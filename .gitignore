@@ -58,3 +58,9 @@ pnpm-debug.log*
 # OS temp
 *.swp
 *.swo
+
+# Local agent metadata
+.agents/
+
+# Local agent metadata
+.agents/
