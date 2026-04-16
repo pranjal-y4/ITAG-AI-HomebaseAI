@@ -1,0 +1,80 @@
+"""
+Luas stop coordinates — Green Line and Red Line.
+Source: Transport for Ireland open data.
+"""
+
+LUAS_GREEN_LINE = [
+    {"name": "Broombridge",           "lat": 53.3709, "lng": -6.2993},
+    {"name": "Cabra",                  "lat": 53.3650, "lng": -6.2943},
+    {"name": "Phibsborough",           "lat": 53.3601, "lng": -6.2778},
+    {"name": "Broadstone",             "lat": 53.3558, "lng": -6.2713},
+    {"name": "DIT",                    "lat": 53.3531, "lng": -6.2675},
+    {"name": "Dominick",               "lat": 53.3516, "lng": -6.2652},
+    {"name": "Parnell",                "lat": 53.3513, "lng": -6.2611},
+    {"name": "O'Connell - GPO",        "lat": 53.3497, "lng": -6.2598},
+    {"name": "O'Connell - Upper",      "lat": 53.3484, "lng": -6.2601},
+    {"name": "Marlborough",            "lat": 53.3487, "lng": -6.2560},
+    {"name": "Westmoreland",           "lat": 53.3462, "lng": -6.2577},
+    {"name": "Trinity",                "lat": 53.3445, "lng": -6.2585},
+    {"name": "Grafton",                "lat": 53.3416, "lng": -6.2602},
+    {"name": "St. Stephen's Green",    "lat": 53.3383, "lng": -6.2591},
+    {"name": "Harcourt",               "lat": 53.3345, "lng": -6.2619},
+    {"name": "Charlemont",             "lat": 53.3311, "lng": -6.2532},
+    {"name": "Ranelagh",               "lat": 53.3274, "lng": -6.2543},
+    {"name": "Beechwood",              "lat": 53.3236, "lng": -6.2560},
+    {"name": "Cowper",                 "lat": 53.3190, "lng": -6.2574},
+    {"name": "Milltown",               "lat": 53.3155, "lng": -6.2594},
+    {"name": "Windy Arbour",           "lat": 53.3086, "lng": -6.2580},
+    {"name": "Dundrum",                "lat": 53.2942, "lng": -6.2447},
+    {"name": "Balally",                "lat": 53.2882, "lng": -6.2410},
+    {"name": "Kilmacud",               "lat": 53.2828, "lng": -6.2363},
+    {"name": "Stillorgan",             "lat": 53.2788, "lng": -6.2220},
+    {"name": "Sandyford",              "lat": 53.2749, "lng": -6.2120},
+    {"name": "Central Park",           "lat": 53.2713, "lng": -6.2115},
+    {"name": "Leopardstown Valley",    "lat": 53.2676, "lng": -6.2027},
+    {"name": "Leopardstown Hospital",  "lat": 53.2647, "lng": -6.1988},
+    {"name": "Cherrywood",             "lat": 53.2540, "lng": -6.1701},
+    {"name": "Laughanstown",           "lat": 53.2490, "lng": -6.1570},
+    {"name": "Carrickmines",           "lat": 53.2440, "lng": -6.1510},
+    {"name": "Brennanstown",           "lat": 53.2400, "lng": -6.1480},
+    {"name": "Cabinteely",             "lat": 53.2360, "lng": -6.1500},
+    {"name": "Bride's Glen",           "lat": 53.2445, "lng": -6.1458},
+]
+
+LUAS_RED_LINE = [
+    {"name": "The Point",              "lat": 53.3484, "lng": -6.2296},
+    {"name": "Mayor Square - NCI",     "lat": 53.3490, "lng": -6.2360},
+    {"name": "Spencer Dock",           "lat": 53.3494, "lng": -6.2413},
+    {"name": "George's Dock",          "lat": 53.3484, "lng": -6.2470},
+    {"name": "Abbey Street",           "lat": 53.3479, "lng": -6.2568},
+    {"name": "Jervis",                 "lat": 53.3469, "lng": -6.2660},
+    {"name": "Four Courts",            "lat": 53.3460, "lng": -6.2740},
+    {"name": "Smithfield",             "lat": 53.3470, "lng": -6.2783},
+    {"name": "Museum",                 "lat": 53.3458, "lng": -6.2836},
+    {"name": "Heuston",                "lat": 53.3464, "lng": -6.2921},
+    {"name": "James's",                "lat": 53.3401, "lng": -6.2930},
+    {"name": "Fatima",                 "lat": 53.3360, "lng": -6.2965},
+    {"name": "Rialto",                 "lat": 53.3329, "lng": -6.2985},
+    {"name": "Suir Road",              "lat": 53.3300, "lng": -6.3010},
+    {"name": "Goldenbridge",           "lat": 53.3279, "lng": -6.3075},
+    {"name": "Drimnagh",               "lat": 53.3255, "lng": -6.3180},
+    {"name": "Blackhorse",             "lat": 53.3231, "lng": -6.3290},
+    {"name": "Bluebell",               "lat": 53.3200, "lng": -6.3400},
+    {"name": "Kylemore",               "lat": 53.3178, "lng": -6.3510},
+    {"name": "Red Cow",                "lat": 53.3112, "lng": -6.3835},
+    {"name": "Kingswood",              "lat": 53.3036, "lng": -6.3880},
+    {"name": "Belgard",                "lat": 53.2963, "lng": -6.3795},
+    {"name": "Cookstown",              "lat": 53.2901, "lng": -6.3750},
+    {"name": "Hospital",               "lat": 53.2900, "lng": -6.3680},
+    {"name": "Tallaght",               "lat": 53.2877, "lng": -6.3729},
+    {"name": "Fettercairn",            "lat": 53.2832, "lng": -6.3950},
+    {"name": "Cheeverstown",           "lat": 53.2802, "lng": -6.4020},
+    {"name": "Citywest Campus",        "lat": 53.2786, "lng": -6.4130},
+    {"name": "Fortunestown",           "lat": 53.2769, "lng": -6.4220},
+    {"name": "Saggart",                "lat": 53.2740, "lng": -6.4310},
+]
+
+def get_all_stops():
+    green = [{"line": "green", **s} for s in LUAS_GREEN_LINE]
+    red   = [{"line": "red",   **s} for s in LUAS_RED_LINE]
+    return green + red

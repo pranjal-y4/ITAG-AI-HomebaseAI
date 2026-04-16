@@ -1,0 +1,33 @@
+# Web framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.10.0
+sse-starlette>=1.1.0
+python-multipart>=0.0.6
+
+# Environment
+python-dotenv>=1.0.0
+
+# AI — Ollama (primary, no key needed — install ollama separately)
+ollama>=0.3.0
+
+# AI — Claude (optional, set ANTHROPIC_API_KEY to enable)
+anthropic>=0.40.0
+
+# AI — Gemini (optional fallback, set GEMINI_API_KEY to enable)
+google-generativeai>=0.7.0
+
+# PDF parsing (lease review)
+pypdf>=4.0.0
+
+# Database — Supabase
+supabase>=2.3.0
+
+# Database — Neon / direct Postgres
+psycopg2-binary>=2.9.9
+
+# Scraping — Daft.ie TLS/browser impersonation
+curl_cffi>=0.7.0
+
+# Vector search (local fallback)
+chromadb>=0.4.0
